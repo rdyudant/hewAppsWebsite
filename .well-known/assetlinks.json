@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mobile.hew_apps",
+      "sha256_cert_fingerprints": [
+        "CB:CB:99:A9:82:E1:F0:4D:6A:26:15:2F:85:B0:C5:70:E6:3E:99:C9:44:71:60:BA:6F:EB:A7:AF:5A:F9:6B:A2"
+      ]
+    }
+  }
+]

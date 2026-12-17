@@ -1718,6 +1718,7 @@ THE SOFTWARE.
 --------------------------------------------------------------------------------
 args
 csslib
+logging
 
 Copyright 2013, the Dart project authors. 
 
@@ -2113,6 +2114,7 @@ file_selector_macos
 file_selector_platform_interface
 file_selector_windows
 flutter_plugin_android_lifecycle
+go_router
 image_picker_for_web
 image_picker_macos
 image_picker_platform_interface
